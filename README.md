@@ -6,6 +6,8 @@ Prática parte 1: https://www.youtube.com/watch?v=fgmWHleD93o
 
 Prática parte 2: Em Breve
 
+![LangChain v1.png](nota_aula/LangChain%20v1.png)
+
 ## Estrutura do Projeto
 
 ```
