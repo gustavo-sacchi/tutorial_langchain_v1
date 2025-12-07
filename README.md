@@ -4,7 +4,7 @@ Codigo fonte do video sobre as novidades da versao 1 do LangChain e LangGraph.
 
 Prática parte 1: https://www.youtube.com/watch?v=fgmWHleD93o
 
-Prática parte 2: Em Breve
+Prática parte 2: https://youtu.be/M4sYSCmw_3U
 
 ![LangChain v1.png](nota_aula/LangChain%20v1.png)
 
